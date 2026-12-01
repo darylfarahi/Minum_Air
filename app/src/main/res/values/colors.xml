@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="water_primary">#1E88E5</color>
+    <color name="water_primary_variant">#1565C0</color>
+    <color name="water_secondary">#00BCD4</color>
+    <color name="water_accent">#0288D1</color>
+    <color name="water_light_bg">#F4F8FB</color>
+    <color name="water_card_bg">#FFFFFF</color>
+    <color name="water_cup_fill">#29B6F6</color>
+    <color name="water_cup_fill_dark">#0288D1</color>
+    <color name="water_cup_glass">#B3E5FC</color>
+    <color name="water_chip_bg">#E1F5FE</color>
+
+    <color name="text_primary">#1A2530</color>
+    <color name="text_secondary">#607D8B</color>
+    <color name="text_muted">#90A4AE</color>
+
+    <color name="success_color">#2E7D32</color>
+    <color name="success_bg">#E8F5E9</color>
+    <color name="warning_color">#E65100</color>
+    <color name="warning_bg">#FFF3E0</color>
+
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>
